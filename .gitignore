@@ -1,0 +1,69 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.pub/
+
+# Environment files
+.env
+*.env
+
+# IntelliJ related
+.idea/
+*.iml
+
+# VSCode related
+.vscode/
+.history/
+
+# Android related
+android/.gradle/
+android/app/*.keystore
+android/local.properties
+
+# iOS related
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+
+# Web related
+web/.dart_tool/
+web/build/
+
+# MacOS related
+macos/Flutter/Flutter.framework
+macos/Flutter/App.framework
+macos/Flutter/ephemeral/
+macos/.symlinks/
+macos/build/
+
+# Linux related
+linux/flutter/ephemeral/
+linux/build/
+
+# Windows related
+windows/flutter/ephemeral/
+windows/build/
+
+# Generated files
+*.log
+*.lock
+*.tmp
+*.temp
+
+# Others
+*.DS_Store
+*.class
+*.swp
+*.swo
+
+# Coverage
+coverage/
+
+# Firebase (optional if using)
+ios/GoogleService-Info.plist
+android/app/google-services.json
